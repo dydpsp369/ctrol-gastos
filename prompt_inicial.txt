@@ -1,0 +1,6 @@
+Leé IMPLEMENTAR_SELECCION_FRAMEWORK_FRONTEND.md
+y ejecutá íntegramente todas las tareas indicadas.
+
+Delegá el trabajo a los agentes especializados.
+No te limites a generar un plan: implementá, verificá
+y documentá los cambios.
